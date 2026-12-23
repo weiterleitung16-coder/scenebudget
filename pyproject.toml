@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scenebudget"
+version = "0.1.0"
+description = "Local-first asset budget checks for indie and mobile games"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = []
+[project.scripts]
+scenebudget = "scenebudget:main"
+[tool.setuptools]
+py-modules = ["scenebudget"]
