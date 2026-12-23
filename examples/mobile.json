@@ -1,0 +1,5 @@
+{
+  "max_triangles": 25000,
+  "max_texture_dimension": 2048,
+  "max_file_mib": 8
+}
